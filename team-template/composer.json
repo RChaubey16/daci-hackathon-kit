@@ -1,0 +1,10 @@
+{
+    "name": "drupal/team_tools",
+    "description": "Tool API tools built at the DACI 2027 hackathon.",
+    "type": "drupal-module",
+    "license": "GPL-2.0-or-later",
+    "require": {
+        "drupal/tool": "^1.0@RC",
+        "drupal/eca_tool": "^1.0@RC"
+    }
+}

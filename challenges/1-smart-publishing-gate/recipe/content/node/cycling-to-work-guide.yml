@@ -1,0 +1,38 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 6ad42270-4aff-5a3a-aafa-381fd04218c2
+  bundle: page
+  default_langcode: en
+  depends:
+    5c22430d-757a-5d86-80a1-2d7d4c1d06fe: media
+    49ba2770-259c-51be-a1af-25f5411fe7e0: taxonomy_term
+default:
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: false
+  title:
+    -
+      value: "The complete, step-by-step 2024 guide to cycling to work in a busy city, even if you have not been on a bicycle in years"
+  field_description:
+    -
+      value: "A guide to cycling to work."
+  field_content:
+    -
+      value: "<p>Cycling to work is often quicker than driving. This guide has everything you need for 2024.</p><h2>Pick a route</h2><p>Try it on a Sunday first. Side roads are slower, but calmer.</p><h2>Get a pass</h2><p>The city's 2024 bicycle parking pass costs ₹300 a year. Applications close in March 2024.</p>"
+      format: content_format
+  moderation_state:
+    -
+      value: "draft"
+  field_featured_image:
+    -
+      entity: 5c22430d-757a-5d86-80a1-2d7d4c1d06fe
+  field_tags:
+    -
+      entity: 49ba2770-259c-51be-a1af-25f5411fe7e0
+  field_seo_description:
+    -
+      value: "This guide explains how to start cycling to work in a busy city, including how to pick a bicycle, how to pick a route, what to wear, what to carry, where to park, how to get a parking pass, how to stay safe in traffic, how to cycle in the rain, and how to keep going after the first week."

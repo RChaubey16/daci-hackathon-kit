@@ -1,0 +1,26 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: e8359514-6c90-54aa-a029-88dd23e4db90
+  bundle: page
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  title:
+    -
+      value: "Visit the library"
+  field_description:
+    -
+      value: "How to get here, and when to come."
+  field_content:
+    -
+      value: "<p>We're a five-minute walk from the railway station.</p><h2>When to come</h2><p>Doors open at 9:00 and close at 17:00. Mornings are the quietest.</p><h2>Getting in</h2><p>There's a ramp at the side entrance.</p>"
+      format: "content_format"
+  moderation_state:
+    -
+      value: "published"

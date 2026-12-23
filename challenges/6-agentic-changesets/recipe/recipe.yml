@@ -1,0 +1,47 @@
+name: 'Challenge 6: Agentic ChangeSets'
+description: >-
+  Workspaces, the tools an agent needs to propose changes in one, and three
+  published pages that have to change together. Contains no solution.
+type: Hackathon
+install:
+  - workspaces
+  - workspaces_ui
+  - tool_belt_workspace
+config:
+  strict: false
+  actions:
+    # The agent may edit pages in a workspace it created, and nowhere else. On
+    # the starter site its role may edit live pages, for "Flag for review". This
+    # sets the whole list again without that, so that tool stops working here.
+    user.role.agent:
+      setProperties:
+        permissions:
+          - 'access content'
+      grantPermissions:
+        - 'create workspace'
+        - 'view own workspace'
+        - 'bypass entity access own workspace'
+        # A workspace can only go live if its pages are in a published state.
+        # On the live site this does nothing, because the agent can't edit there.
+        - 'use basic_editorial transition publish'
+        - 'use text format content_format'
+    # Reviews, publishes and undoes.
+    user.role.content_editor:
+      grantPermissions:
+        - 'administer workspaces'
+    # The publish tool is left out on purpose: a person approves.
+    mcp_server_tool_bridge.mcp_tool_config.workspace_create_and_switch:
+      createIfNotExists:
+        id: workspace_create_and_switch
+        tool_id: 'tool_belt:workspace_create_and_switch'
+        status: true
+    mcp_server_tool_bridge.mcp_tool_config.workspace_tracked_content:
+      createIfNotExists:
+        id: workspace_tracked_content
+        tool_id: 'tool_belt:workspace_tracked_content'
+        status: true
+    mcp_server_tool_bridge.mcp_tool_config.entity_update:
+      createIfNotExists:
+        id: entity_update
+        tool_id: 'tool_belt:entity_update'
+        status: true

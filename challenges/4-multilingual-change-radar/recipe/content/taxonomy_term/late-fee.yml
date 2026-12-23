@@ -1,0 +1,31 @@
+_meta:
+  version: '1.0'
+  entity_type: taxonomy_term
+  uuid: 58eef1a8-4ef7-58b9-8f59-177e3e6f0dce
+  bundle: glossary
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  name:
+    -
+      value: "late fee"
+  weight:
+    -
+      value: 0
+translations:
+  hi:
+    status:
+      -
+        value: true
+    name:
+      -
+        value: "विलंब शुल्क"
+  mr:
+    status:
+      -
+        value: true
+    name:
+      -
+        value: "विलंब शुल्क"

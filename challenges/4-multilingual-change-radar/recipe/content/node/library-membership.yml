@@ -1,0 +1,61 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 7027c5ec-7fb9-5eaf-aa66-0151085b0283
+  bundle: page
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  title:
+    -
+      value: "Join the city library"
+  field_description:
+    -
+      value: "Membership is free. You need a library card to borrow books."
+  field_content:
+    -
+      value: "<p>Membership is free for everyone who lives in the city. You need a library card to borrow books.</p><h2>Borrowing</h2><p>You can borrow four books for 14 days. After that, the late fee is ₹2 a day for each book.</p><h2>Reading room</h2><p>The reading room is open every day from 8:00 to 20:00.</p>"
+      format: "content_format"
+  moderation_state:
+    -
+      value: "published"
+translations:
+  hi:
+    status:
+      -
+        value: true
+    title:
+      -
+        value: "शहर के पुस्तकालय से जुड़ें"
+    field_description:
+      -
+        value: "सदस्यता मुफ़्त है। किताबें लेने के लिए पुस्तकालय कार्ड ज़रूरी है।"
+    field_content:
+      -
+        value: "<p>शहर में रहने वाले हर व्यक्ति के लिए सदस्यता मुफ़्त है। किताबें लेने के लिए पुस्तकालय कार्ड ज़रूरी है।</p><h2>किताबें लेना</h2><p>आप 14 दिनों के लिए चार किताबें ले सकते हैं। उसके बाद हर किताब पर रोज़ ₹2 विलंब शुल्क लगता है।</p><h2>वाचन कक्ष</h2><p>वाचन कक्ष हर दिन 8:00 से 20:00 बजे तक खुला रहता है।</p>"
+        format: "content_format"
+    moderation_state:
+      -
+        value: "published"
+  mr:
+    status:
+      -
+        value: true
+    title:
+      -
+        value: "शहराच्या ग्रंथालयाचे सदस्य व्हा"
+    field_description:
+      -
+        value: "सदस्यत्व मोफत आहे. पुस्तके घेण्यासाठी ग्रंथालय कार्ड आवश्यक आहे."
+    field_content:
+      -
+        value: "<p>शहरात राहणाऱ्या प्रत्येकासाठी सदस्यत्व मोफत आहे. पुस्तके घेण्यासाठी ग्रंथालय कार्ड आवश्यक आहे.</p><h2>पुस्तके घेणे</h2><p>तुम्ही 14 दिवसांसाठी चार पुस्तके घेऊ शकता. त्यानंतर प्रत्येक पुस्तकासाठी दररोज ₹2 विलंब शुल्क लागते.</p><h2>वाचन कक्ष</h2><p>वाचन कक्ष दररोज 8:00 ते 20:00 पर्यंत खुला असतो.</p>"
+        format: "content_format"
+    moderation_state:
+      -
+        value: "published"

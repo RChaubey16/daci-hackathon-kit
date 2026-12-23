@@ -1,0 +1,18 @@
+name: 'Challenge 1: Smart Publishing Gate'
+description: >-
+  Four draft articles to test a publishing check on, and the modules the
+  challenge needs. Contains no solution.
+type: Hackathon
+install:
+  # Lets an ECA model react when a page moves from draft to published.
+  - eca_workflow
+  # Tools that read and change a page's draft or published state.
+  - tool_belt_content_moderation
+config:
+  strict: false
+  actions:
+    # On the plain starter, an agent only sees published pages. This challenge
+    # is about drafts, so its user may read them. It still can't change them.
+    user.role.agent:
+      grantPermissions:
+        - 'view any unpublished content'

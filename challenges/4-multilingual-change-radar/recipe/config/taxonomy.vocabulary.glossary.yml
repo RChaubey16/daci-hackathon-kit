@@ -1,0 +1,8 @@
+langcode: en
+status: true
+dependencies: {  }
+name: Glossary
+vid: glossary
+description: 'Approved terms. Each translation of a term is the approved word in that language.'
+weight: 0
+new_revision: false

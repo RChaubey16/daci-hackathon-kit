@@ -1,0 +1,26 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 7c856548-2397-58e7-90b3-7f08f4e2b381
+  bundle: page
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  title:
+    -
+      value: "A school kitchen garden that feeds 240 children"
+  field_description:
+    -
+      value: "How one school grows a third of its own vegetables."
+  field_content:
+    -
+      value: "<p>A government school in the old town now grows a third of the vegetables its kitchen uses. The garden feeds 240 children, and it takes up less room than a tennis court.</p><h2>How it started</h2><p>Two teachers cleared a yard full of broken desks in June 2025. Parents brought soil, and a local nursery gave the first 300 seedlings.</p><h2>What they grow</h2><p>Spinach, tomatoes, beans and gourds. The children water the beds before the first class, and the cook decides what to pick.</p><h2>What it costs</h2><p>About ₹4,000 a month, mostly for seeds and compost. The school saves roughly ₹11,000 a month on vegetables.</p><h2>What went wrong</h2><p>Monkeys ate the first tomato crop. The school now covers the beds with netting, and grows chillies along the edge.</p>"
+      format: "content_format"
+  moderation_state:
+    -
+      value: "published"

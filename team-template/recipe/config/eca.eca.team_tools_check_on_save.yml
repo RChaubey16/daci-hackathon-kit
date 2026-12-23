@@ -1,0 +1,64 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - eca_base
+    - eca_content
+    - eca_tool
+    - team_tools
+id: team_tools_check_on_save
+label: 'Check a page when it is saved'
+weight: null
+template: null
+modeller: fallback
+version: 1.0.0
+events:
+  created:
+    plugin: 'content_entity:insert'
+    label: 'Page created'
+    configuration:
+      type: 'node page'
+    successors:
+      -
+        id: check
+        condition: ''
+  updated:
+    plugin: 'content_entity:update'
+    label: 'Page updated'
+    configuration:
+      type: 'node page'
+    successors:
+      -
+        id: check
+        condition: ''
+conditions:
+  # Moving a page to the trash is also an update, and then nobody may view it.
+  worked:
+    plugin: eca_scalar
+    configuration:
+      left: '[tool_result:success]'
+      right: '1'
+      operator: equal
+      type: value
+      case: false
+      negate: false
+gateways: {  }
+actions:
+  check:
+    label: 'Tool: Check page'
+    plugin: 'eca_tool:team_tools_check_page'
+    configuration:
+      tool_input_page: '[entity]'
+      tool_input_page__mode: token
+      tool_output_problems: problems
+      result_token_name: tool_result
+    successors:
+      -
+        id: show
+        condition: worked
+  show:
+    label: 'Show the result to the editor'
+    plugin: eca_warning_message
+    configuration:
+      message: '[tool_result:message]'
+    successors: {  }

@@ -1,0 +1,30 @@
+name: 'Team tools'
+description: >-
+  Installs this team's tools, shows them to coding agents over MCP, and adds an
+  ECA model that runs one inside Drupal. Needs a site built with the
+  Tool API hackathon kit.
+type: Hackathon
+install:
+  - eca_base
+  - eca_content
+  - eca_tool
+  - mcp_server_tool_bridge
+  - tool_belt_content
+  - team_tools
+config:
+  strict: false
+  actions:
+    # One entry for each tool an agent may call. An agent sees it as
+    # tool_api__<id>.
+    mcp_server_tool_bridge.mcp_tool_config.team_tools_check_page:
+      createIfNotExists:
+        id: team_tools_check_page
+        tool_id: team_tools_check_page
+        status: true
+    # Gives an agent the "handle" that a tool with a page input asks for. It
+    # only loads what the agent's user may view.
+    mcp_server_tool_bridge.mcp_tool_config.entity_load_by_id:
+      createIfNotExists:
+        id: entity_load_by_id
+        tool_id: 'tool_belt:entity_load_by_id'
+        status: true

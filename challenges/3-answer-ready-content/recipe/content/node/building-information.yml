@@ -1,0 +1,26 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 3a0fee04-001b-5e20-9d77-fa03de982a0e
+  bundle: page
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  title:
+    -
+      value: "Information"
+  field_description:
+    -
+      value: "Information."
+  field_content:
+    -
+      value: "<p>The building department is committed to excellence in service delivery and has been serving citizens for many years with dedication and it may be noted that various permissions are required for various types of construction activity and citizens are advised to ensure that all the necessary documents are submitted in the prescribed format at the concerned counter during working hours failing which the application may not be processed and further that the fee as applicable from time to time has to be paid and the time taken depends on the nature of the application and other factors and for more information please contact the department.</p>"
+      format: "content_format"
+  moderation_state:
+    -
+      value: "published"

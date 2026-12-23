@@ -1,0 +1,26 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 52954124-cc83-5e1d-9f71-bac2e8608e01
+  bundle: page
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  title:
+    -
+      value: "Events at the library"
+  field_description:
+    -
+      value: "Story time, book club and study evenings."
+  field_content:
+    -
+      value: "<h2>Story time</h2><p>Every Saturday at 11:00, for children under 8.</p><h2>Book club</h2><p>The first Friday of the month at 16:00. It has to end by 17:00, when the library closes.</p>"
+      format: "content_format"
+  moderation_state:
+    -
+      value: "published"

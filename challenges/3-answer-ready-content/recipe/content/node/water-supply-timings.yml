@@ -1,0 +1,32 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: cead2fb6-45dd-55c9-aa0c-53a945f8e28a
+  bundle: page
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  title:
+    -
+      value: "Water supply timings"
+  created:
+    -
+      value: 1617253200
+  changed:
+    -
+      value: 1617253200
+  field_description:
+    -
+      value: "When water is supplied in each ward."
+  field_content:
+    -
+      value: "<p>These timings apply from 1 April 2021 until further notice.</p><h2>Morning supply</h2><p>Wards 1 to 6 get water from 6:00 to 8:00. Wards 7 to 12 get it from 8:00 to 10:00.</p><h2>During the lockdown</h2><p>Tankers will visit containment zones every evening. Call the control room to ask for one.</p>"
+      format: "content_format"
+  moderation_state:
+    -
+      value: "published"

@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: abfd5684-bb87-5728-abb1-710a89788836
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: "IMG_2041.png"
+  uri:
+    -
+      value: "public://IMG_2041.png"
+  filemime:
+    -
+      value: "image/png"
+  filesize:
+    -
+      value: 4160
+  status:
+    -
+      value: true

@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 02d391de-446d-5b30-80c8-97b65d3ff663
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: "library-shelves.png"
+  uri:
+    -
+      value: "public://library-shelves.png"
+  filemime:
+    -
+      value: "image/png"
+  filesize:
+    -
+      value: 11452
+  status:
+    -
+      value: true

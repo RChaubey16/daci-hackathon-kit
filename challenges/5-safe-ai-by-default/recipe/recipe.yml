@@ -1,0 +1,13 @@
+name: 'Challenge 5: Safe AI by Default'
+description: >-
+  Three draft articles: a safe one, one with made-up personal details, and one
+  that only looks as if it has some. Contains no solution.
+type: Hackathon
+config:
+  strict: false
+  actions:
+    # On the plain starter, an agent only sees published pages. This challenge
+    # is about what it may read, so it starts with too much access.
+    user.role.agent:
+      grantPermissions:
+        - 'view any unpublished content'

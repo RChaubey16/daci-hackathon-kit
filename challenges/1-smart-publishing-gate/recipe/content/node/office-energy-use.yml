@@ -1,0 +1,41 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: d957e732-cd0e-5afb-b8e1-3ecddffefba3
+  bundle: page
+  default_langcode: en
+  depends:
+    e29dd52d-9758-57e7-ba73-50353c91b053: media
+    e60a1168-6699-5f7f-ac96-e3ec12148640: taxonomy_term
+default:
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: false
+  title:
+    -
+      value: "How we cut our office energy use by a third"
+  field_description:
+    -
+      value: "What worked, what did not, and what it cost."
+  field_content:
+    -
+      value: "<p>Our office used a third less electricity after six months. Three changes made most of the difference.</p><h2>What we changed</h2><h4>Lights</h4><p>We put sensors in the meeting rooms and corridors.</p><h4>Cooling</h4><p>We set the air conditioning two degrees higher. To see the numbers, <a href=\"https://example.com/energy\">click here</a>.</p><h2>What it cost</h2><p>The sensors paid for themselves in five months. For the full report, <a href=\"https://example.com/report\">click here</a>.</p>"
+      format: content_format
+  moderation_state:
+    -
+      value: "draft"
+  field_featured_image:
+    -
+      entity: e29dd52d-9758-57e7-ba73-50353c91b053
+  field_tags:
+    -
+      entity: e60a1168-6699-5f7f-ac96-e3ec12148640
+  field_seo_title:
+    -
+      value: "How we cut our office energy use by a third"
+  field_seo_description:
+    -
+      value: "Three changes cut our office electricity use by a third in six months. See what worked, what did not, and what it cost."

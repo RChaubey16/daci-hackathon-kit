@@ -1,0 +1,34 @@
+name: 'Challenge 4: Multilingual Change Radar'
+description: >-
+  Adds Hindi and Marathi, three translated pages, and a glossary of approved
+  terms. Contains no solution.
+type: Hackathon
+install:
+  - language
+  - content_translation
+  - taxonomy
+  # Its tool loads or adds a translation, for people who may edit the page.
+  - tool_belt_content_translation
+config:
+  strict: false
+  import:
+    # Without this, Drupal's built-in "no language" entries are missing.
+    language:
+      - language.entity.und
+      - language.entity.zxx
+  actions:
+    language.entity.hi:
+      createIfNotExists:
+        id: hi
+        label: Hindi
+        weight: 1
+    language.entity.mr:
+      createIfNotExists:
+        id: mr
+        label: Marathi
+        weight: 2
+    user.role.content_editor:
+      grantPermissions:
+        - 'create content translations'
+        - 'update content translations'
+        - 'translate any entity'

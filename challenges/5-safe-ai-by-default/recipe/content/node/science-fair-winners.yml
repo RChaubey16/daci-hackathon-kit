@@ -1,0 +1,26 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 92feaec8-923b-5926-b6dc-c3be2dc36bad
+  bundle: page
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: false
+  title:
+    -
+      value: "Science fair: three projects to watch"
+  field_description:
+    -
+      value: "What this year's winning projects do."
+  field_content:
+    -
+      value: "<p>Students from 14 schools showed 62 projects at this year's science fair. Three stood out.</p><h2>A cheaper water filter</h2><p>It uses sand, charcoal and a clay pot, and costs ₹90 to make.</p><h2>A bus stop that counts people</h2><p>A small sensor tells the depot when a stop is crowded.</p><h2>Paper from banana stems</h2><p>One stem makes about 40 sheets.</p>"
+      format: "content_format"
+  moderation_state:
+    -
+      value: "draft"

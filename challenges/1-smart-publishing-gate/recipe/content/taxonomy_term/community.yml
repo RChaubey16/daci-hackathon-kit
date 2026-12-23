@@ -1,0 +1,16 @@
+_meta:
+  version: '1.0'
+  entity_type: taxonomy_term
+  uuid: fa3bc2a0-a1bc-521f-9774-4dfff3eb24f7
+  bundle: tags
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  name:
+    -
+      value: "Community"
+  weight:
+    -
+      value: 0

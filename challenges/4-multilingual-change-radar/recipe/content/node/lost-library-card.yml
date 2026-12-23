@@ -1,0 +1,61 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 4dbfcf84-c479-5703-be45-a0bfaf19fdf4
+  bundle: page
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  title:
+    -
+      value: "Lost your library card?"
+  field_description:
+    -
+      value: "How to get a new library card."
+  field_content:
+    -
+      value: "<p>Tell us as soon as you can, so nobody else can use your library card.</p><h2>Get a new one</h2><p>A new library card costs ₹50. Bring a photo ID to any branch.</p>"
+      format: "content_format"
+  moderation_state:
+    -
+      value: "published"
+translations:
+  hi:
+    status:
+      -
+        value: true
+    title:
+      -
+        value: "पुस्तकालय कार्ड खो गया?"
+    field_description:
+      -
+        value: "नया पुस्तकालय कार्ड कैसे लें।"
+    field_content:
+      -
+        value: "<p>हमें जल्द से जल्द बताएँ, ताकि कोई और आपके पुस्तकालय कार्ड का उपयोग न कर सके।</p><h2>नया कार्ड लें</h2><p>नए पुस्तकालय कार्ड की कीमत ₹50 है। किसी भी शाखा में फ़ोटो पहचान पत्र लाएँ।</p>"
+        format: "content_format"
+    moderation_state:
+      -
+        value: "published"
+  mr:
+    status:
+      -
+        value: true
+    title:
+      -
+        value: "ग्रंथालय कार्ड हरवले?"
+    field_description:
+      -
+        value: "नवीन कार्ड कसे मिळवायचे."
+    field_content:
+      -
+        value: "<p>आम्हाला लवकरात लवकर कळवा, म्हणजे दुसरे कोणी तुमचे वाचक ओळखपत्र वापरू शकणार नाही.</p><h2>नवीन कार्ड मिळवा</h2><p>नवीन वाचक ओळखपत्राची किंमत ₹50 आहे. कोणत्याही शाखेत फोटो ओळखपत्र आणा.</p>"
+        format: "content_format"
+    moderation_state:
+      -
+        value: "published"

@@ -1,0 +1,32 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 01bee0c4-219f-5211-8ec4-cacd3f3765f3
+  bundle: page
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  title:
+    -
+      value: "How do I apply for a building permit?"
+  field_description:
+    -
+      value: "Apply online with three documents. Most permits take 15 working days and cost ₹1,200."
+  field_content:
+    -
+      value: "<p>Apply online with your site plan, your proof of ownership and an engineer's certificate. Most permits take 15 working days and cost ₹1,200.</p><h2>Who needs a permit?</h2><p>Anyone who adds a floor, a room or a balcony. You don't need one for painting, repairs or a garden wall under 1.5 metres.</p><h2>What do I need?</h2><ul><li>A site plan, signed by an architect</li><li>Proof that you own the property</li><li>A certificate from a structural engineer</li></ul><h2>How long does it take?</h2><p>15 working days. In 2026, the office decided nine in ten applications on time, according to its <a href=\"https://example.com/permit-report-2026\">yearly permit report</a>.</p><h2>What if my application is refused?</h2><p>You can appeal within 30 days. The <a href=\"https://example.com/building-rules\">city building rules</a> explain how.</p>"
+      format: "content_format"
+  moderation_state:
+    -
+      value: "published"
+  field_seo_title:
+    -
+      value: "How to apply for a building permit"
+  field_seo_description:
+    -
+      value: "Apply online with three documents. Most building permits take 15 working days and cost ₹1,200. See who needs one and how to appeal."

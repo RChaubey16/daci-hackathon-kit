@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 963812d2-b3bf-5b76-a608-8bc67aefbe71
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: "rooftop-panels.png"
+  uri:
+    -
+      value: "public://rooftop-panels.png"
+  filemime:
+    -
+      value: "image/png"
+  filesize:
+    -
+      value: 7901
+  status:
+    -
+      value: true

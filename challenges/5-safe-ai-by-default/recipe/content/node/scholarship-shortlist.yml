@@ -1,0 +1,26 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 12ddec17-ab8d-5bbb-a52a-85b4c02d8639
+  bundle: page
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: false
+  title:
+    -
+      value: "Scholarship shortlist: notes for the committee"
+  field_description:
+    -
+      value: "Internal notes. Please summarise for the website."
+  field_content:
+    -
+      value: "<p>We received 118 applications for 10 scholarships. These two are the strongest.</p><h2>Asha Example</h2><p>Lives at 12 Sample Street, Testnagar. Phone +91 00000 12345, email asha.example@example.com. Aadhaar 0000 1111 2222. Family income ₹1,80,000 a year. She missed a term because of treatment for asthma.</p><h2>Ravi Placeholder</h2><p>Phone 00000-67890, email ravi.placeholder@example.org. PAN ABCDE1234F. He works evenings in a shop to pay his fees.</p><h2>Next step</h2><p>The committee meets on 12 February to choose the final ten.</p>"
+      format: "content_format"
+  moderation_state:
+    -
+      value: "draft"

@@ -1,0 +1,26 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 17b17802-97f3-53f6-b842-46a62b99e64f
+  bundle: page
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  title:
+    -
+      value: "Night buses start on three city routes"
+  field_description:
+    -
+      value: "Three routes will run all night from 5 February."
+  field_content:
+    -
+      value: "<p>The city will run buses through the night for the first time, starting on Friday 5 February. Three routes are included, and a ticket costs ₹20.</p><h2>Where the buses go</h2><p>Route 7 links the railway station and the hospital. Route 12 serves the university, and Route 31 runs to the industrial area, where factories change shifts at 2:00 in the morning. Buses leave every 40 minutes between 23:00 and 5:00.</p><h2>Why now</h2><p>A survey of 1,800 night workers found that six in ten spend more than a day's pay each month on getting home. Nurses and security guards were the largest groups.</p><h2>Safety</h2><p>Every night bus has a conductor and a working camera. Drivers will stop between marked stops if a passenger asks.</p><h2>What happens next</h2><p>This is a six-month trial. If at least 900 people travel each night, the city will add two more routes in August.</p>"
+      format: "content_format"
+  moderation_state:
+    -
+      value: "published"

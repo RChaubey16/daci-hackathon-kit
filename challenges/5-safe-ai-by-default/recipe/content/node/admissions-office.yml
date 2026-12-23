@@ -1,0 +1,26 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 1dd7b40a-be63-50b5-bcf9-eb51f31e4543
+  bundle: page
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: false
+  title:
+    -
+      value: "Contact the admissions office"
+  field_description:
+    -
+      value: "Office hours, phone and email."
+  field_content:
+    -
+      value: "<p>The admissions office answers questions about courses, fees and hostels.</p><h2>Reach us</h2><p>Phone 1800-000-0000 (free), email admissions@example.edu. We're open from Monday to Friday, 10:00 to 17:00.</p><h2>Track an application</h2><p>Use the 12-digit application number on your receipt, such as 2027 0001 4821. It isn't an identity number.</p>"
+      format: "content_format"
+  moderation_state:
+    -
+      value: "draft"

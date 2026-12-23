@@ -1,0 +1,61 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: c77d6d1f-9035-573f-94cf-b727da11171d
+  bundle: page
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  title:
+    -
+      value: "Visit the city museum"
+  field_description:
+    -
+      value: "Opening hours and tickets."
+  field_content:
+    -
+      value: "<p>The museum is open from Tuesday to Sunday, 10:00 to 18:00. It is closed on Mondays.</p><h2>Tickets</h2><p>A ticket costs ₹150. Children under 12 enter free.</p><h2>Photography</h2><p>You may take photos without a flash.</p>"
+      format: "content_format"
+  moderation_state:
+    -
+      value: "published"
+translations:
+  hi:
+    status:
+      -
+        value: true
+    title:
+      -
+        value: "शहर का संग्रहालय देखें"
+    field_description:
+      -
+        value: "खुलने का समय और टिकट।"
+    field_content:
+      -
+        value: "<p>संग्रहालय मंगलवार से रविवार, 10:00 से 18:00 बजे तक खुला रहता है। सोमवार को बंद रहता है।</p><h2>टिकट</h2><p>एक टिकट ₹100 का है। 12 साल से छोटे बच्चों का प्रवेश मुफ़्त है।</p><h2>फ़ोटो</h2><p>आप बिना फ़्लैश के फ़ोटो ले सकते हैं।</p>"
+        format: "content_format"
+    moderation_state:
+      -
+        value: "published"
+  mr:
+    status:
+      -
+        value: true
+    title:
+      -
+        value: "शहराचे संग्रहालय पाहा"
+    field_description:
+      -
+        value: "उघडण्याची वेळ आणि तिकिटे."
+    field_content:
+      -
+        value: "<p>संग्रहालय मंगळवार ते रविवार, 10:00 ते 18:00 पर्यंत खुले असते. सोमवारी बंद असते.</p><h2>तिकिटे</h2><p>एका तिकिटाची किंमत ₹150 आहे. 12 वर्षांखालील मुलांना प्रवेश मोफत आहे.</p><h2>फोटो</h2><p>तुम्ही फ्लॅशशिवाय फोटो काढू शकता.</p>"
+        format: "content_format"
+    moderation_state:
+      -
+        value: "published"

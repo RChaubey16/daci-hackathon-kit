@@ -1,0 +1,26 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 8cd6226a-dfc9-5242-ad98-901cf1febafa
+  bundle: page
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: false
+  title:
+    -
+      value: "Monsoon trekking near Pune for beginners"
+  field_description:
+    -
+      value: "What to know before your first monsoon trek."
+  field_content:
+    -
+      value: "<p>The hills around Pune turn green within a week of the first rain. This guide is for people who have never trekked before.</p><h2>Before you go</h2><p>Start early, carry two litres of water, and wear shoes with a good grip. Turn back if the path is under water.</p><h2>What to pack</h2><ul><li>A light rain jacket</li><li>A change of socks</li><li>A torch</li></ul>"
+      format: content_format
+  moderation_state:
+    -
+      value: "draft"

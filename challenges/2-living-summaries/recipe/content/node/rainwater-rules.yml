@@ -1,0 +1,26 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: cb7cf6d0-b07e-59e2-8491-d5ec14b8d483
+  bundle: page
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  title:
+    -
+      value: "New rainwater rules for apartment buildings"
+  field_description:
+    -
+      value: "Buildings with 20 or more flats must collect rainwater."
+  field_content:
+    -
+      value: "<p>Apartment buildings with 20 or more flats must collect and store rainwater from 1 June 2027. The rule applies to old and new buildings.</p><h2>What buildings must do</h2><p>Install a tank or a recharge pit that can take the first 30 minutes of heavy rain. An engineer must check it every two years.</p><h2>Help with the cost</h2><p>The city will pay half the cost, up to ₹75,000 a building. Applications open on 1 March and close on 30 April.</p><h2>If you do nothing</h2><p>Buildings that miss the deadline pay 10% more for water until the work is done. Buildings with no space for a tank can ask for an exception.</p>"
+      format: "content_format"
+  moderation_state:
+    -
+      value: "published"

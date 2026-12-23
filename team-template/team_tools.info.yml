@@ -1,0 +1,8 @@
+name: 'Team tools'
+type: module
+description: 'Tool API tools built at the DACI 2027 hackathon.'
+package: 'DACI hackathon'
+core_version_requirement: ^11.3
+dependencies:
+  - drupal:node
+  - tool:tool

@@ -1,0 +1,25 @@
+_meta:
+  version: '1.0'
+  entity_type: media
+  uuid: 77d8a7e6-1b4d-5f79-b3f2-ca8a5512125d
+  bundle: image
+  default_langcode: en
+  depends:
+    02d391de-446d-5b30-80c8-97b65d3ff663: file
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  name:
+    -
+      value: "Library shelves"
+  field_media_image:
+    -
+      entity: 02d391de-446d-5b30-80c8-97b65d3ff663
+      alt: "Sorted books on three long library shelves"
+      title: ""
+      width: 1200
+      height: 675

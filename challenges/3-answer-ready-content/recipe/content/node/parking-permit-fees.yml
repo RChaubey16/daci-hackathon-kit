@@ -1,0 +1,29 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: ec835f44-fda9-5d92-925f-c098c6479863
+  bundle: page
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  status:
+    -
+      value: true
+  title:
+    -
+      value: "Parking permit fees"
+  field_description:
+    -
+      value: "What a residents parking permit costs."
+  field_content:
+    -
+      value: "<p>A residents' parking permit costs ₹600 a year for the first car and ₹1,500 for the second.</p><h2>How to pay</h2><p>Pay online or at any ward office. Permits start on the day you pay.</p><h2>Who pays less</h2><p>People with a disability card pay nothing.</p>"
+      format: "content_format"
+  moderation_state:
+    -
+      value: "published"
+  field_seo_description:
+    -
+      value: "A residents parking permit costs ₹600 a year for the first car and ₹1,500 for the second."

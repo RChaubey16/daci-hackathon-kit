@@ -1,0 +1,16 @@
+_meta:
+  version: '1.0'
+  entity_type: taxonomy_term
+  uuid: 49ba2770-259c-51be-a1af-25f5411fe7e0
+  bundle: tags
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  name:
+    -
+      value: "Commuting"
+  weight:
+    -
+      value: 0

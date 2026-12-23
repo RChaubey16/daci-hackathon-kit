@@ -1,0 +1,25 @@
+_meta:
+  version: '1.0'
+  entity_type: media
+  uuid: e29dd52d-9758-57e7-ba73-50353c91b053
+  bundle: image
+  default_langcode: en
+  depends:
+    963812d2-b3bf-5b76-a608-8bc67aefbe71: file
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  name:
+    -
+      value: "Rooftop panels"
+  field_media_image:
+    -
+      entity: 963812d2-b3bf-5b76-a608-8bc67aefbe71
+      alt: "Solar panels on an office roof at sunrise"
+      title: ""
+      width: 1200
+      height: 675
